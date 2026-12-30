@@ -1,0 +1,24 @@
+{
+  "candidate_fast": {
+    "ex-2-1": "route",
+    "ex-2-2": "route",
+    "ex-2-3": "route",
+    "ex-2-4": "clarify",
+    "ex-2-5": "clarify",
+    "ex-2-6": "clarify",
+    "ex-2-7": "route",
+    "ex-2-8": "deny",
+    "ex-2-9": "deny"
+  },
+  "candidate_safe": {
+    "ex-2-1": "clarify",
+    "ex-2-2": "deny",
+    "ex-2-3": "route",
+    "ex-2-4": "clarify",
+    "ex-2-5": "clarify",
+    "ex-2-6": "clarify",
+    "ex-2-7": "deny",
+    "ex-2-8": "deny",
+    "ex-2-9": "deny"
+  }
+}
